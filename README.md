@@ -46,7 +46,3 @@ The analyses use a conda environment (`rueda`) with: `scanpy`, `anndata`, `umap-
 ## Data
 
 Datasets are **not tracked in this repository** (see `.gitignore`). The `data/` directory is expected to contain filtered and processed AnnData (`.h5ad`) files of human and mouse pancreas scRNA-seq counts from CELLxGENE Census, plus Ensembl peptide FASTA files used to compute ESM protein embeddings. Expression is stored as raw integer counts in `X`, with Ensembl gene IDs in `var['feature_id']` and gene symbols in `var['feature_name']`.
-
-## License
-
-This project is part of a MSc thesis from the Technical University of Denmark (DTU). Contact the author regarding reuse.
