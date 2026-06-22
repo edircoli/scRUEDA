@@ -1,8 +1,8 @@
 # scRUEDA
 
-**Reconstruction of Unmapped Expression via Denoising Adaptation** — a cross-species single-cell RNA-seq integration and translation framework.
+**single-cell Reconstruction of Unseen Expressions via Directed Alignment** — a cross-species single-cell RNA-seq integration and translation framework.
 
-scRUEDA builds latent-space models that integrate and translate cell representations across species (*Homo sapiens* and *Mus musculus*), using lung and pancreas scRNA-seq data from [CELLxGENE Census](https://cellxgene.cziscience.com/). It follows a SATURN-style approach, leveraging ESM protein embeddings derived from Ensembl peptide sequences to align genes across species.
+scRUEDA builds latent-space models that integrate and translate cell representations across species (*Homo sapiens* and *Mus musculus*). It follows a SATURN-style approach, leveraging ESM protein embeddings derived from Ensembl peptide sequences to align genes across species.
 
 ## Repository structure
 
@@ -45,8 +45,8 @@ The analyses use a conda environment (`rueda`) with: `scanpy`, `anndata`, `umap-
 
 ## Data
 
-Datasets are **not tracked in this repository** (see `.gitignore`). The `data/` directory is expected to contain filtered and processed AnnData (`.h5ad`) files of human and mouse lung/pancreas scRNA-seq counts from CELLxGENE Census, plus Ensembl peptide FASTA files used to compute ESM protein embeddings. Expression is stored as raw integer counts in `X`, with Ensembl gene IDs in `var['feature_id']` and gene symbols in `var['feature_name']`.
+Datasets are **not tracked in this repository** (see `.gitignore`). The `data/` directory is expected to contain filtered and processed AnnData (`.h5ad`) files of human and mouse pancreas scRNA-seq counts from CELLxGENE Census, plus Ensembl peptide FASTA files used to compute ESM protein embeddings. Expression is stored as raw integer counts in `X`, with Ensembl gene IDs in `var['feature_id']` and gene symbols in `var['feature_name']`.
 
 ## License
 
-This project is part of an MSc thesis. Contact the author regarding reuse.
+This project is part of a MSc thesis from the Technical University of Denmark (DTU). Contact the author regarding reuse.
