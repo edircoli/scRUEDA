@@ -29,7 +29,7 @@ The workflow lives in `docs/notebooks/`, organized in stages:
 
 - **`00_dataset/`** — dataset assembly and gene-to-ESM embedding generation
 - **`01_integration/`** — cross-species integration (ABACO, DGD, SATURN)
-- **`02_translation/`** — cross-species translation (conditional flow matching, CGD/CFGD)
+- **`02_translation/`** — cross-species translation (conditional flow matching)
 - **`03_masking/`** — masking and density-evolution experiments
 - **`04_evaluation/`** — evaluation of reconstructed expression
 
